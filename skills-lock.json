@@ -7,6 +7,13 @@
       "source": "vercel-labs/skills",
       "sourceType": "github"
     },
+    "pplx-cli": {
+      "commit": "086a69856928ecf2aa404ca015f40db7b6af428a",
+      "computedHash": "4534b126ea4c771a5caa87d7c1318a4dafe5a7044714561a832e997116f84ba4",
+      "skillPath": "skills/pplx-cli/SKILL.md",
+      "source": "perplexityai/api-platform-developers",
+      "sourceType": "github"
+    },
     "property-based-testing": {
       "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "computedHash": "1fadba845ba4a8f8916bb58f5b61dda6142780851ffb6a5a5ff82574b7798bfa",
