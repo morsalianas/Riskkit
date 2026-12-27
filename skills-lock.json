@@ -13,13 +13,6 @@
       "skillPath": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
       "source": "trailofbits/skills",
       "sourceType": "github"
-    },
-    "risk-metrics-calculation": {
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "computedHash": "c9139015eef55e406260701eb355dc1ec548776fb8d91049797cdb0d7dab49de",
-      "skillPath": "plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md",
-      "source": "wshobson/agents",
-      "sourceType": "github"
     }
   },
   "version": 2
